@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:/Users/Usuario/Desktop/landing\" && find . -type f -not -path './.git/*' -not -path './node_modules/*' -not -path './.next/*' | sort)",
+      "WebFetch(domain:franquicia.dia.es)",
+      "WebFetch(domain:kreko.io)",
+      "Bash(DST=\"C:/Users/Usuario/landing franquicias\" *)",
+      "Bash(npm install *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.name=juan -c user.email=juan@kreko.io commit -q -m ' *)"
+    ]
+  }
+}

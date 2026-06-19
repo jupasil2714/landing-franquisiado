@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+@utility animate-scroll {
+  animation: scroll 35s linear infinite;
+}
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #3B4559;
+  --color-body-text: #6e6e6e;
+  --color-accent: #F4946C;
+  --color-accent-light: #FDF0EB;
+  --color-accent-dark: #E07A52;
+  --color-navy: #3B4559;
+  --color-navy-light: #4A5568;
+  --color-clean-gray: #F5F5F5;
+  --color-dark-gray: #6e6e6e;
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-inter-tight);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-body-text);
+  font-family: var(--font-sans), Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-size: 18px;
+}
+
+.hero-gradient-heading {
+  position: relative;
+}
+
+.hero-gradient-heading::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    circle at var(--gradient-x, 50%) var(--gradient-y, 25%),
+    #F4946C,
+    #E07A52,
+    transparent
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  pointer-events: none;
+}
