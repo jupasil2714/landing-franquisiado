@@ -91,7 +91,17 @@ export default function Footer({ dict }: FooterProps) {
 
         <div className="mt-16 border-t border-white/10 pt-8">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-            <p className="text-sm text-white/40">{dict.footer.contact}</p>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+              {dict.footer.legal.map((link) => (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  className="text-sm text-white/40 transition-colors hover:text-white"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </div>
             <p className="text-sm text-white/40">
               &copy; {new Date().getFullYear()} Kreko. {dict.footer.rights}
             </p>

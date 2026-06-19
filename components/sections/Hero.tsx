@@ -59,11 +59,11 @@ export default function Hero({ dict, locale }: HeroProps) {
       <div className="mx-auto max-w-[1440px] px-8">
         <div className="text-center">
           <span className="inline-block rounded-full bg-accent-light px-4 py-1.5 text-sm font-medium text-accent-dark">
-            {dict.hero.label}
+            {dict.home.hero.label}
           </span>
           <h1
             ref={headingRef}
-            data-text={dict.hero.title}
+            data-text={dict.home.hero.title}
             className="hero-gradient-heading mx-auto mt-6 max-w-[900px] font-[family-name:var(--font-inter-tight)] text-[40px] font-medium leading-[1.15] text-foreground md:text-[60px] md:leading-[1.15] lg:text-[76px] lg:leading-[1.2]"
             style={
               {
@@ -72,15 +72,15 @@ export default function Hero({ dict, locale }: HeroProps) {
               } as React.CSSProperties
             }
           >
-            {dict.hero.title}
+            {dict.home.hero.title}
           </h1>
           <p className="mx-auto mt-8 max-w-[620px] text-base leading-relaxed text-body-text">
-            {dict.hero.subtitle}
+            {dict.home.hero.subtitle}
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <Button href={`/${locale}/contacto`}>{dict.hero.cta}</Button>
-            <Button href="#phases" variant="secondary">
-              {dict.hero.ctaSecondary}
+            <Button href={`/${locale}/contacto`}>{dict.home.hero.cta}</Button>
+            <Button href={`/${locale}/como-abrir`} variant="secondary">
+              {dict.home.hero.ctaSecondary}
             </Button>
           </div>
         </div>

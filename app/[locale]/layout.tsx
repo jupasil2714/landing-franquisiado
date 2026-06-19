@@ -30,11 +30,11 @@ export async function generateMetadata({
   const isEs = locale === "es";
   return {
     title: isEs
-      ? "Kreko - Servicio al franquiciado"
-      : "Kreko - Franchisee service",
+      ? "Kreko - Programa de franquicias"
+      : "Kreko - Franchise program",
     description: isEs
-      ? "Acompañamiento integral para tu tienda: apertura, gestión diaria, formación y crédito. Nunca recorres el camino solo."
-      : "End-to-end support for your store: opening, daily management, training, and credit. You never walk the path alone.",
+      ? "Únete a la red de tiendas que operan con tecnología, datos y crédito. Te acompañamos desde la apertura hasta el crecimiento."
+      : "Join the network of stores that run on technology, data, and credit. We support you from opening to growth.",
   };
 }
 

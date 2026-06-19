@@ -33,25 +33,44 @@ export default function Navbar({ dict, locale }: NavbarProps) {
           </a>
 
           {/* Desktop Links */}
-          <div className="hidden items-center gap-8 lg:flex">
-            <a
-              href={`/${locale}#phases`}
-              className="text-base text-foreground transition-colors hover:text-foreground/60"
-            >
-              {dict.nav.phases}
-            </a>
-            <a
-              href={`/${locale}#pillars`}
-              className="text-base text-foreground transition-colors hover:text-foreground/60"
-            >
-              {dict.nav.support}
-            </a>
-            <a
-              href={`/${locale}/contacto`}
-              className="text-base text-foreground transition-colors hover:text-foreground/60"
-            >
-              {dict.nav.contact}
-            </a>
+          <div className="hidden items-center gap-7 lg:flex">
+            {dict.nav.items.map((item) => (
+              <div key={item.label} className="group relative">
+                <a
+                  href={item.href}
+                  className="flex items-center gap-1 py-2 text-base text-foreground transition-colors hover:text-foreground/60"
+                >
+                  {item.label}
+                  {item.children && (
+                    <svg
+                      className="h-4 w-4 transition-transform duration-200 group-hover:rotate-180"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                    >
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+                    </svg>
+                  )}
+                </a>
+
+                {item.children && (
+                  <div className="invisible absolute left-0 top-full z-10 min-w-[240px] translate-y-1 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
+                    <div className="rounded-2xl border border-foreground/5 bg-white p-2 shadow-lg">
+                      {item.children.map((child) => (
+                        <a
+                          key={child.href}
+                          href={child.href}
+                          className="block rounded-xl px-4 py-2.5 text-sm text-foreground/80 transition-colors hover:bg-clean-gray hover:text-foreground"
+                        >
+                          {child.label}
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            ))}
 
             {/* Language switcher */}
             <a
@@ -61,7 +80,7 @@ export default function Navbar({ dict, locale }: NavbarProps) {
               {dict.langSwitch}
             </a>
 
-            <Button href={`/${locale}/contacto`}>{dict.nav.cta}</Button>
+            <Button href={dict.nav.ctaHref}>{dict.nav.cta}</Button>
           </div>
 
           {/* Mobile Hamburger */}
