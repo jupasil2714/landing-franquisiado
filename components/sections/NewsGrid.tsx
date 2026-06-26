@@ -25,14 +25,20 @@ export default function NewsGrid({ dict }: NewsGridProps) {
           </Button>
         </div>
 
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {data.cards.map((card, i) => (
             <a
               key={i}
               href={card.href}
               className="group flex flex-col overflow-hidden rounded-3xl bg-white transition-shadow duration-300 hover:shadow-lg"
             >
-              <PhotoPlaceholder ratio="aspect-[16/10]" label={card.tag} rounded="rounded-none" />
+              <PhotoPlaceholder
+                ratio="aspect-[16/10]"
+                label={card.tag}
+                src={card.image}
+                alt={card.title}
+                rounded="rounded-none"
+              />
               <div className="flex flex-1 flex-col p-6">
                 <span className="text-xs font-medium uppercase tracking-wider text-accent">
                   {card.tag}

@@ -11,27 +11,9 @@ const es: Dictionary = {
         children: [
           { label: "El modelo de franquicia", href: "/es/modelo" },
           { label: "Tipos de franquicia", href: "/es/tipos" },
-          { label: "Servicio de acompañamiento", href: "/es/acompanamiento" },
         ],
       },
-      {
-        label: "Cómo abrir tu tienda",
-        href: "/es/como-abrir",
-        children: [
-          { label: "Perfil del franquiciado", href: "/es/perfil" },
-          { label: "Cómo abrir tu tienda", href: "/es/como-abrir" },
-          { label: "Acompañamiento en la apertura", href: "/es/apertura" },
-          { label: "Preguntas frecuentes", href: "/es/preguntas" },
-        ],
-      },
-      {
-        label: "Líderes",
-        href: "/es/grupo",
-        children: [
-          { label: "Nuestro grupo", href: "/es/grupo" },
-          { label: "Cada día más cerca", href: "/es/cobertura" },
-        ],
-      },
+      { label: "Cómo abrir tu tienda", href: "/es/como-abrir" },
       { label: "Actualidad", href: "/es/actualidad" },
       { label: "Contacto", href: "/es/contacto" },
     ],
@@ -42,26 +24,27 @@ const es: Dictionary = {
       label: "Programa de franquicias",
       title: "Tu tienda merece crecer. Nosotros te ayudamos.",
       subtitle:
-        "Únete a la red de tiendas que operan con tecnología, datos y crédito. Te acompañamos en cada paso: desde la apertura hasta el crecimiento.",
+        "Únete a la red de tiendas que operan con tecnología, datos y un modelo probado. Te acompañamos en cada paso: desde la apertura hasta el crecimiento.",
       cta: "Quiero saber más",
       ctaSecondary: "Cómo abrir tu tienda",
     },
     stats: [
-      { value: "1ª", label: "red de tiendas inteligentes de barrio en LATAM" },
+      { value: "1ª", label: "red de tiendas inteligentes de barrio de Colombia" },
       { value: "+10%", label: "de crecimiento mensual promedio en ventas" },
-      { value: "0%", label: "de impagos en los créditos desplegados" },
-      { value: "24/7", label: "tu copiloto siempre disponible" },
+      { value: "24/7", label: "Soporte operativo" },
     ],
     emprendedores: {
       label: "Buscamos emprendedores",
       title: "Si quieres tener tu propia tienda, este es tu lugar.",
       body: [
         "No necesitas experiencia previa ni un gran capital. Necesitas ganas de crecer y un socio que te respalde.",
-        "Te damos la tecnología, la formación y el crédito para que tu tienda funcione desde el primer día. Tú pones el sueño; nosotros, las herramientas.",
+        "Te damos la tecnología, la formación y el acompañamiento para que tu tienda funcione desde el primer día. Tú pones el sueño; nosotros, las herramientas.",
       ],
-      cta: { label: "Descubre el perfil", href: "/es/perfil" },
+      image: "/images/tienda.png",
+      cta: { label: "Descubre el perfil", href: "/es/como-abrir" },
     },
     modelo: {
+      image: "/images/tienda.png",
       label: "El modelo",
       title: "Un modelo pensado para que te vaya bien.",
       intro:
@@ -89,20 +72,18 @@ const es: Dictionary = {
     cifras: {
       title: "La red en cifras",
       body: [
-        "Cada transacción construye la identidad financiera de tu tienda. Con esos datos desbloqueamos crédito que la banca tradicional no ve.",
-        "Tiendas activas y retenidas, créditos desplegados sin impagos y un crecimiento mensual sostenido: así medimos que el modelo funciona.",
+        "Cada transacción construye la identidad financiera de tu tienda. Con esos datos desbloqueamos productos financieros que te pueden ayudar a crecer a futuro.",
+        "Tiendas activas y rentables que te permiten emprender y poder lograr que tu negocio sobreviva en el tiempo.",
       ],
     },
     noticias: {
       label: "Actualidad",
       title: "Lo último de la red",
       cards: [
-        { title: "Historias de tenderos que transformaron su negocio", tag: "Historias", href: "/es/actualidad" },
-        { title: "Cómo el crédito justo cambió una tienda de barrio", tag: "Crédito", href: "/es/actualidad" },
-        { title: "Nuevas herramientas para gestionar tu inventario", tag: "Producto", href: "/es/actualidad" },
-        { title: "Webinar: claves para abrir tu primera tienda", tag: "Eventos", href: "/es/actualidad" },
-        { title: "El Kreko Score explicado en 3 minutos", tag: "Datos", href: "/es/actualidad" },
-        { title: "Expansión: nuevas tiendas en la red", tag: "Crecimiento", href: "/es/actualidad" },
+        { title: "Historias de tenderos que transformaron su negocio", tag: "Historias", href: "/es/actualidad", image: "/images/kreko-blog-historias.png" },
+        { title: "Cómo un buen modelo cambió una tienda de barrio", tag: "Modelo", href: "/es/actualidad", image: "/images/kreko-blog-modelo.png" },
+        { title: "Nuevas herramientas para gestionar tu inventario", tag: "Producto", href: "/es/actualidad", image: "/images/kreko-blog-producto.png" },
+        { title: "Webinar: claves para abrir tu primera tienda", tag: "Eventos", href: "/es/actualidad", image: "/images/kreko-blog-eventos.png" },
       ],
       cta: { label: "Ver toda la actualidad", href: "/es/actualidad" },
     },
@@ -116,21 +97,21 @@ const es: Dictionary = {
       label: "La red",
       title: "Tiendas que dan gusto visitar",
       slides: [
-        "Fachada",
-        "Frutas y verduras",
-        "Panadería",
-        "Bebidas",
-        "Snacks",
-        "Caja",
-        "Charcutería",
-        "Café",
+        { label: "Tienda 10", image: "/images/buendiatrinidad.png"},
+        { label: "Tienda 8", image: "/images/distritograf.png"},
+        { label: "Tienda 5", image: "/images/trinidadgalan.png"},
+        { label: "Tienda 9", image: "/images/camelias.png"},
+        { label: "Snacks", image: "/images/camelias.png"},
+        { label: "Caja", image: "/images/camelias.png"},
+        { label: "Charcutería", image: "/images/camelias.png"},
+        { label: "Café", image: "/images/camelias.png"},
       ],
     },
     lider: {
       title: "Elige una red líder",
       body: [
         "Ser parte de la red significa no estar solo. Detrás de tu tienda hay tecnología, un equipo humano y una comunidad de tenderos que comparten lo que funciona.",
-        "Combinamos operación con inteligencia artificial, datos que construyen tu historial financiero y crédito a tu medida. Todo en un solo lugar, pensado para que tu tienda crezca de forma sostenible.",
+        "Combinamos operación con inteligencia artificial, datos que construyen tu historial financiero y productos que te ayudan a crecer. Todo en un solo lugar, pensado para que tu tienda crezca de forma sostenible.",
         "Te acompañamos antes de abrir, en la puesta en marcha, en el día a día y cuando llega el momento de expandirte. Tu éxito es nuestro modelo de negocio.",
       ],
     },
@@ -152,19 +133,22 @@ const es: Dictionary = {
         label: "La franquicia",
         title: "El modelo de franquicia",
         subtitle:
-          "Un modelo de bajo riesgo y alta rentabilidad, respaldado por tecnología, datos y crédito.",
+          "Un modelo de bajo riesgo y alta rentabilidad, respaldado por tecnología, datos y acompañamiento.",
       },
       blocks: [
         {
           type: "textImage",
           label: "Cómo funciona",
-          title: "Tres capas que trabajan para tu tienda",
+          title: "Tres capas que sostienen tu franquicia",
           body: [
-            "El copiloto opera contigo: compras, inventario, precios y flujo de caja en tiempo real.",
-            "Cada transacción construye tu historial financiero. Con esos datos, accedes a crédito a tu medida.",
+            "Copiloto: una inteligencia que trabaja contigo y te guía en compras, inventario, precios y caja, para que tomes mejores decisiones cada día.",
+            "Operativa: procesos, proveedores y herramientas ya probados, listos para que tu tienda funcione desde el primer día sin improvisar.",
+            "Marca reconocida: te respaldas en una marca en la que los clientes confían y entras a una red que crece y comparte lo que funciona.",
           ],
           imageSide: "right",
           photoLabel: "Tienda",
+          image: "/images/tablero.png",
+          ratio: "aspect-[1200/630]",
           cta: { label: "Tipos de franquicia", href: "/es/tipos" },
         },
         {
@@ -178,7 +162,29 @@ const es: Dictionary = {
             { title: "Acompañamiento total", description: "Un equipo humano y un copiloto siempre contigo." },
           ],
         },
-        { type: "cta", title: "¿Quieres conocer los números de tu caso?", button: "Hablemos" },
+        {
+          type: "points",
+          label: "Cómo te acompañamos",
+          title: "Un servicio integral, paso a paso",
+          intro: "Cuatro etapas pensadas para que nunca te falte apoyo.",
+          points: [
+            { title: "Preparación y diagnóstico", description: "Entendemos tu tienda antes de empezar." },
+            { title: "Puesta en marcha", description: "Activamos todo para que operes desde el primer día." },
+            { title: "Gestión diaria", description: "Tu copiloto en el día a día del negocio." },
+            { title: "Crecimiento y expansión", description: "Cuando te conocemos, te llevamos más lejos." },
+          ],
+        },
+        {
+          type: "textImage",
+          title: "Formación, herramientas y equipo",
+          body: [
+            "Accede a todo nuestro conocimiento, con teoría y práctica en tienda.",
+            "Tecnología fácil de usar y un equipo humano que te respalda de forma constante.",
+          ],
+          imageSide: "right",
+          photoLabel: "Equipo", image: "/images/equipo.jpeg",
+        },
+        { type: "cta", title: "¿List@ para empezar con apoyo real?", button: "Quiero saber más" },
       ],
     },
     tipos: {
@@ -203,7 +209,7 @@ const es: Dictionary = {
           title: "Te ayudamos a elegir",
           body: [
             "Analizamos tu zona, tu presupuesto y tus metas para recomendarte el formato ideal.",
-            "Cada formato incluye el mismo acompañamiento: tecnología, formación y crédito.",
+            "Cada formato incluye el mismo acompañamiento: tecnología, formación y soporte.",
           ],
           imageSide: "left",
           photoLabel: "Formato",
@@ -211,45 +217,12 @@ const es: Dictionary = {
         { type: "cta", title: "¿No sabes cuál elegir?", button: "Te asesoramos" },
       ],
     },
-    acompanamiento: {
-      hero: {
-        label: "La franquicia",
-        title: "Servicio de acompañamiento",
-        subtitle:
-          "Nunca recorres el camino solo. Te acompañamos antes, durante y después de abrir.",
-      },
-      blocks: [
-        {
-          type: "points",
-          label: "Cómo te acompañamos",
-          title: "Un servicio integral, paso a paso",
-          intro:
-            "Cuatro etapas pensadas para que nunca te falte apoyo.",
-          points: [
-            { title: "Preparación y diagnóstico", description: "Entendemos tu tienda antes de empezar." },
-            { title: "Puesta en marcha", description: "Activamos todo para que operes desde el primer día." },
-            { title: "Gestión diaria", description: "Tu copiloto en el día a día del negocio." },
-            { title: "Crecimiento y crédito", description: "Cuando te conocemos, te llevamos más lejos." },
-          ],
-        },
-        {
-          type: "textImage",
-          title: "Formación, herramientas y equipo",
-          body: [
-            "Accede a todo nuestro conocimiento, con teoría y práctica en tienda.",
-            "Tecnología fácil de usar y un equipo humano que te respalda de forma constante.",
-          ],
-          imageSide: "right",
-          photoLabel: "Equipo",
-        },
-        { type: "cta", title: "¿List@ para empezar con apoyo real?", button: "Quiero saber más" },
-      ],
-    },
-    perfil: {
+    "como-abrir": {
       hero: {
         label: "Cómo abrir tu tienda",
-        title: "Perfil del franquiciado",
-        subtitle: "No buscamos un currículum. Buscamos ganas de crecer.",
+        title: "Cómo abrir tu tienda, paso a paso",
+        subtitle:
+          "Desde tu perfil hasta la apertura: un proceso claro y acompañado, con todas tus dudas resueltas.",
       },
       blocks: [
         {
@@ -271,18 +244,8 @@ const es: Dictionary = {
             "Lo importante es la actitud; las herramientas las ponemos nosotros.",
           ],
           imageSide: "left",
-          photoLabel: "Franquiciado",
+          photoLabel: "Franquiciado", image: "/images/usuario.png",
         },
-        { type: "cta", title: "¿Te ves al frente de tu tienda?", button: "Da el primer paso" },
-      ],
-    },
-    "como-abrir": {
-      hero: {
-        label: "Cómo abrir tu tienda",
-        title: "Cómo abrir tu tienda paso a paso",
-        subtitle: "Un proceso claro y acompañado, desde la primera reunión hasta la apertura.",
-      },
-      blocks: [
         {
           type: "points",
           label: "El proceso",
@@ -296,23 +259,14 @@ const es: Dictionary = {
         },
         {
           type: "stats",
-          title: "Lo que puedes esperar",
+          title: "Lo que puedes esperar al unirte a Kreko",
           stats: [
             { value: "Semanas", label: "y no meses para empezar a operar" },
-            { value: "0", label: "papeleo eterno: te guiamos en todo" },
+            { value: "Comunidad", label: "trabajas conectado con otros negocios" },
             { value: "1:1", label: "acompañamiento personalizado" },
+            { value: "100%", label: "abastecimiento y tecnología" },
           ],
         },
-        { type: "cta", title: "¿Empezamos tu proceso?", button: "Quiero saber más" },
-      ],
-    },
-    apertura: {
-      hero: {
-        label: "Cómo abrir tu tienda",
-        title: "Acompañamiento en la apertura",
-        subtitle: "El día de la apertura no estás solo: un equipo especializado está contigo.",
-      },
-      blocks: [
         {
           type: "textImage",
           label: "Las primeras semanas",
@@ -322,11 +276,11 @@ const es: Dictionary = {
             "Un equipo especializado te acompaña de cerca durante las primeras semanas.",
           ],
           imageSide: "right",
-          photoLabel: "Apertura",
+          photoLabel: "Apertura", image: "/images/tiendaadentro.jpeg" ,
         },
         {
           type: "points",
-          title: "Qué incluye",
+          title: "Qué incluye la apertura",
           points: [
             { title: "Tienda lista", description: "Todo preparado para abrir." },
             { title: "Herramientas conectadas", description: "POS, datos y copiloto funcionando." },
@@ -334,76 +288,22 @@ const es: Dictionary = {
             { title: "Soporte cercano", description: "Resolvemos cualquier imprevisto." },
           ],
         },
-        { type: "cta", title: "¿Quieres abrir con apoyo real?", button: "Hablemos" },
-      ],
-    },
-    preguntas: {
-      hero: {
-        label: "Cómo abrir tu tienda",
-        title: "Preguntas frecuentes",
-        subtitle: "Resolvemos las dudas más comunes antes de dar el paso.",
-      },
-      blocks: [
         {
           type: "faq",
           label: "FAQ",
           title: "Lo que más nos preguntan",
           items: [
-            { q: "¿Necesito experiencia previa?", a: "No. Te formamos desde cero y te acompañamos en todo el proceso." },
-            { q: "¿Cuánto capital necesito?", a: "Menos del que imaginas. Diseñamos un plan accesible y a tu medida." },
-            { q: "¿Cuánto tarda la apertura?", a: "Semanas, no meses. Te guiamos para que el proceso sea ágil." },
-            { q: "¿Qué pasa después de abrir?", a: "Seguimos contigo en el día a día y cuando quieras crecer." },
-            { q: "¿Cómo funciona el crédito?", a: "Tus datos construyen tu historial y desbloquean crédito a tu medida." },
+            { q: "¿Necesito experiencia previa?", a: "No. Te formamos desde cero y te acompañamos en todo el proceso. Con Kreko te encargas de atender a tus clientes, nosotros del resto" },
+            { q: "¿Cuánto capital necesito?", a: "Menos del que imaginas. Diseñamos un plan accesible y a tu medida. Una tienda puede tener un valor desde 30M a 50M dependiendo del tamaño" },
+            { q: "¿Cuánto tarda la apertura?", a: "Semanas, no meses. Te guiamos para que el proceso sea ágil. Kreko te entrega la tienda lista para operar, tu solo te entrenas para tomar tu neogcio" },
+            { q: "¿Qué pasa después de abrir?", a: "Seguimos contigo en el día a día y cuando quieras crecer. Nosotros somos tu socio, es una franquicia que forma parte de una red" },
+            { q: "¿Qué incluye el modelo de franquicia?", a: "Tecnología, formación, marca, acompañamiento y herramientas para operar y hacer crecer tu tienda." },
+            { q: "¿Ustedes abastecen los productos?", a: "Ya contamos con negociaciones y relaciones directas con los proveedores, por lo que te ayudamos a construir toda la red necesaria para una tienda bien abastecida" },
+            { q: "¿Qué financiación puedo obtener?", a: "Te podemos ayudar con capital de trabajo a 7-15 dias, con el objetivo de que puedeas abastecer tu negocio si suben las ventas." },
+            { q: "¿En que consiste la tecnología?", a: "Imaginate que tienes una oficina administrativa, gente ayudandote con pedidos, precios, contabilidad, finanzas. Esto todo lo hacemos con agentes que te ayudan 24/7" },
           ],
         },
-        { type: "cta", title: "¿Tienes otra duda?", button: "Escríbenos" },
-      ],
-    },
-    grupo: {
-      hero: {
-        label: "Líderes",
-        title: "Nuestro grupo",
-        subtitle: "Tecnología, fintech y retail al servicio de las tiendas de barrio.",
-      },
-      blocks: [
-        {
-          type: "richtext",
-          title: "Quiénes somos",
-          body: [
-            "Construimos el sistema operativo y financiero de las tiendas de barrio en LATAM.",
-            "Unimos operación con inteligencia artificial, datos que crean historial financiero y crédito a la medida de cada tienda. Nuestro objetivo es que cada tendero pueda competir y crecer.",
-          ],
-        },
-        {
-          type: "stats",
-          stats: [
-            { value: "3.7M", label: "tiendas en LATAM" },
-            { value: "740K", label: "tiendas nuevas cada año" },
-            { value: "LATAM", label: "el mercado que queremos transformar" },
-          ],
-        },
-        { type: "cta", title: "¿Quieres ser parte?", button: "Únete a la red" },
-      ],
-    },
-    cobertura: {
-      hero: {
-        label: "Líderes",
-        title: "Cada día más cerca",
-        subtitle: "Crecemos barrio a barrio, ciudad a ciudad.",
-      },
-      blocks: [
-        {
-          type: "textImage",
-          label: "Cobertura",
-          title: "Una red que crece contigo",
-          body: [
-            "Sumamos nuevas tiendas cada mes y llevamos la red a más barrios.",
-            "Donde abras tu tienda, llevamos tecnología, crédito y acompañamiento.",
-          ],
-          imageSide: "left",
-          photoLabel: "Mapa",
-        },
-        { type: "cta", title: "¿Tu barrio está listo para una tienda inteligente?", button: "Quiero saber más" },
+        { type: "cta", title: "¿Empezamos tu proceso?", button: "Quiero saber más" },
       ],
     },
     actualidad: {
@@ -419,7 +319,7 @@ const es: Dictionary = {
           title: "Historias y novedades",
           cards: [
             { title: "Historias de tenderos que transformaron su negocio", tag: "Historias", href: "/es/actualidad" },
-            { title: "Cómo el crédito justo cambió una tienda de barrio", tag: "Crédito", href: "/es/actualidad" },
+            { title: "Cómo un buen modelo cambió una tienda de barrio", image: "/images/kreko-log.modelo.svg", tag: "Modelo", href: "/es/actualidad" },
             { title: "Nuevas herramientas para gestionar tu inventario", tag: "Producto", href: "/es/actualidad" },
             { title: "Webinar: claves para abrir tu primera tienda", tag: "Eventos", href: "/es/actualidad" },
             { title: "El Kreko Score explicado en 3 minutos", tag: "Datos", href: "/es/actualidad" },
@@ -441,30 +341,25 @@ const es: Dictionary = {
 
   footer: {
     description:
-      "El sistema operativo y financiero que acompaña a tu tienda en cada paso: operación, datos y crédito.",
+      "El sistema operativo y financiero que acompaña a tu tienda en cada paso: operación, datos y acompañamiento.",
     columns: [
       {
         title: "La franquicia",
         links: [
           { label: "El modelo de franquicia", href: "/es/modelo" },
           { label: "Tipos de franquicia", href: "/es/tipos" },
-          { label: "Servicio de acompañamiento", href: "/es/acompanamiento" },
         ],
       },
       {
         title: "Cómo abrir tu tienda",
         links: [
-          { label: "Perfil del franquiciado", href: "/es/perfil" },
           { label: "Cómo abrir tu tienda", href: "/es/como-abrir" },
-          { label: "Acompañamiento en la apertura", href: "/es/apertura" },
-          { label: "Preguntas frecuentes", href: "/es/preguntas" },
+          { label: "Preguntas frecuentes", href: "/es/como-abrir" },
         ],
       },
       {
-        title: "Líderes",
+        title: "Recursos",
         links: [
-          { label: "Nuestro grupo", href: "/es/grupo" },
-          { label: "Cada día más cerca", href: "/es/cobertura" },
           { label: "Actualidad", href: "/es/actualidad" },
           { label: "Contacto", href: "/es/contacto" },
         ],

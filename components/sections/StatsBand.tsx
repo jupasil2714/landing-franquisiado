@@ -19,7 +19,7 @@ export default function StatsBand({ dict }: StatsBandProps) {
   return (
     <section className="bg-clean-gray py-16 lg:py-20">
       <div className="mx-auto max-w-[1440px] px-8">
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-8 sm:grid-cols-3">
           {dict.home.stats.map((stat, i) => (
             <div key={i} className="flex flex-col items-center text-center">
               <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-accent/10">

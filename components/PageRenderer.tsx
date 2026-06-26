@@ -68,8 +68,10 @@ function BlockRenderer({
         <section className={`py-20 ${bg}`}>
           <div className="mx-auto grid max-w-[1440px] items-center gap-12 px-8 lg:grid-cols-2 lg:gap-16">
             <PhotoPlaceholder
-              ratio="aspect-[4/3]"
+              ratio={block.ratio ?? "aspect-[4/3]"}
               label={block.photoLabel ?? "Foto"}
+              src={block.image}
+              alt={block.imageAlt ?? block.title}
               className={imageFirst ? "order-last lg:order-first" : "order-last"}
             />
             <div className={imageFirst ? "lg:order-last" : ""}>
@@ -134,7 +136,11 @@ function BlockRenderer({
                 {block.title}
               </p>
             )}
-            <div className="grid gap-8 sm:grid-cols-3">
+            <div
+              className={`grid gap-8 sm:grid-cols-2 ${
+                block.stats.length === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"
+              }`}
+            >
               {block.stats.map((stat, i) => (
                 <div key={i}>
                   <p className="font-[family-name:var(--font-inter-tight)] text-4xl font-semibold text-accent lg:text-5xl">
@@ -163,6 +169,8 @@ function BlockRenderer({
                   <PhotoPlaceholder
                     ratio="aspect-[16/10]"
                     label={card.tag ?? "Foto"}
+                    src={card.image}
+                    alt={card.title}
                     rounded="rounded-none"
                   />
                   <div className="flex flex-1 flex-col p-6">

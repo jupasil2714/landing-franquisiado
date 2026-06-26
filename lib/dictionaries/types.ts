@@ -23,6 +23,9 @@ export type Block =
       body: string[];
       imageSide?: "left" | "right";
       photoLabel?: string;
+      image?: string;
+      imageAlt?: string;
+      ratio?: string;
       cta?: { label: string; href: string };
     }
   | {
@@ -37,7 +40,7 @@ export type Block =
       type: "cards";
       label?: string;
       title: string;
-      cards: { title: string; tag?: string; href?: string }[];
+      cards: { title: string; tag?: string; href?: string; image?: string }[];
     }
   | { type: "faq"; label?: string; title: string; items: { q: string; a: string }[] }
   | { type: "richtext"; title?: string; body: string[] }
@@ -61,6 +64,7 @@ export interface Dictionary {
       label: string;
       title: string;
       body: string[];
+      image?: string;
       cta: { label: string; href: string };
     };
     modelo: {
@@ -68,17 +72,18 @@ export interface Dictionary {
       title: string;
       intro: string;
       points: PointItem[];
+      image?: string;
       cta: { label: string; href: string };
     };
     cifras: { title: string; body: string[] };
     noticias: {
       label: string;
       title: string;
-      cards: { title: string; tag: string; href: string }[];
+      cards: { title: string; tag: string; href: string; image?: string }[];
       cta: { label: string; href: string };
     };
     webinars: { title: string; subtitle: string; cta: string };
-    tiendas: { label: string; title: string; slides: string[] };
+    tiendas: { label: string; title: string; slides: { label: string; image?: string }[] };
     lider: { title: string; body: string[] };
   };
   cta: {

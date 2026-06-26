@@ -40,7 +40,12 @@ export default function StoresCarousel({ dict }: StoresCarouselProps) {
       >
         {data.slides.map((slide, i) => (
           <SwiperSlide key={i}>
-            <PhotoPlaceholder ratio="aspect-[3/4]" label={slide} />
+            <PhotoPlaceholder
+              ratio="aspect-[3/4]"
+              label={slide.label}
+              src={slide.image}
+              alt={slide.label}
+            />
           </SwiperSlide>
         ))}
       </Swiper>

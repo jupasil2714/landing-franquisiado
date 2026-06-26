@@ -1,23 +1,40 @@
+import Image from "next/image";
+
 interface PhotoPlaceholderProps {
   /** Aspect ratio utility, e.g. "aspect-[4/3]", "aspect-square", "aspect-video" */
   ratio?: string;
-  /** Optional label shown inside the placeholder */
+  /** Optional label shown inside the empty placeholder */
   label?: string;
+  /** Path or URL of the real photo. When set, the photo is shown instead of the placeholder. */
+  src?: string;
+  /** Alt text for the photo (accessibility / SEO) */
+  alt?: string;
   className?: string;
   rounded?: string;
 }
 
 /**
- * Styled placeholder that marks where a photo will go.
- * Uses the kreko palette so the photo spaces read as part of the design,
- * not as broken images. Replace with <Image /> when real assets exist.
+ * Photo slot. If `src` is provided it renders the real image (optimized via
+ * next/image); otherwise it shows a styled kreko placeholder marking where a
+ * photo will go. To add a photo: drop the file in /public/images and pass its
+ * path, e.g. src="/images/mi-foto.jpg".
  */
 export default function PhotoPlaceholder({
   ratio = "aspect-[4/3]",
   label = "Foto",
+  src,
+  alt = "",
   className = "",
   rounded = "rounded-3xl",
 }: PhotoPlaceholderProps) {
+  if (src) {
+    return (
+      <div className={`relative ${ratio} w-full overflow-hidden ${rounded} ${className}`}>
+        <Image src={src} alt={alt} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+      </div>
+    );
+  }
+
   return (
     <div
       className={`relative flex ${ratio} w-full items-center justify-center overflow-hidden ${rounded} bg-gradient-to-br from-accent-light to-clean-gray ${className}`}

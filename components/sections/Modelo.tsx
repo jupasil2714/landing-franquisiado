@@ -11,7 +11,13 @@ export default function Modelo({ dict }: ModeloProps) {
   return (
     <section className="bg-clean-gray py-24">
       <div className="mx-auto grid max-w-[1440px] items-center gap-12 px-8 lg:grid-cols-2 lg:gap-16">
-        <PhotoPlaceholder ratio="aspect-[4/3]" label="Tienda" className="order-last lg:order-first" />
+        <PhotoPlaceholder
+          ratio="aspect-[4/3]"
+          label="Tienda"
+          src={data.image}
+          alt={data.title}
+          className="order-last lg:order-first"
+        />
         <div>
           <h2 className="mb-4 font-[family-name:var(--font-inter-tight)] text-sm font-medium uppercase tracking-wider text-body-text">
             {data.label}

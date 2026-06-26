@@ -29,7 +29,12 @@ export default function Emprendedores({ dict }: EmprendedoresProps) {
             <Button href={data.cta.href}>{data.cta.label}</Button>
           </div>
         </div>
-        <PhotoPlaceholder ratio="aspect-[4/3]" label="Franquiciado" />
+        <PhotoPlaceholder
+          ratio="aspect-[4/3]"
+          label="Franquiciado"
+          src={data.image}
+          alt={data.title}
+        />
       </div>
     </section>
   );
